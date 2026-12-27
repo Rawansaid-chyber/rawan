@@ -1,7 +1,7 @@
 'use client';
 import { motion } from 'framer-motion';
 import { Download, ExternalLink } from 'lucide-react';
-import { profile, education, certificates } from '@/content.config';
+import { profile, education, certificates, strengths, community } from '@/content.config';
 import { useLanguage } from '@/components/LanguageProvider';
 
 export default function Resume({ sectionRef }: { sectionRef?: React.RefObject<HTMLElement> }) {
@@ -86,6 +86,27 @@ export default function Resume({ sectionRef }: { sectionRef?: React.RefObject<HT
               <div key={c.title} style={{ marginBottom: 10 }}>
                 <p style={{ fontSize: 12, color: 'var(--text-muted)' }}>{c.title}</p>
                 <p style={{ fontSize: 11, color: 'var(--syn-comment)', fontFamily: 'JetBrains Mono, monospace' }}>{c.date}</p>
+              </div>
+            ))}
+          </div>
+          <div>
+            <p style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 11, color: 'var(--syn-comment)', marginBottom: 12 }}>
+              {'// strengths'}
+            </p>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+              {strengths.map(s => (
+                <span key={s} className="tag-pill">{s}</span>
+              ))}
+            </div>
+          </div>
+          <div>
+            <p style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 11, color: 'var(--syn-comment)', marginBottom: 12 }}>
+              {'// community & memberships'}
+            </p>
+            {community.map(c => (
+              <div key={c.label} style={{ marginBottom: 10 }}>
+                <p style={{ fontSize: 12, fontWeight: 600, color: 'var(--text-primary)' }}>{c.label}</p>
+                <p style={{ fontSize: 12, color: 'var(--text-muted)', lineHeight: 1.5 }}>{c.description}</p>
               </div>
             ))}
           </div>

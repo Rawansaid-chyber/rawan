@@ -8,9 +8,10 @@ export const profile = {
   basedIn: 'Muscat, OM',
   writes: ['JavaScript', 'Swift', 'SQL', 'PHP', 'Python', 'MATLAB'],
   availability: 'available' as const,
-  avatarUrl: '/avatar.jpg',
+  avatarUrl: '/profile-new.jpg',
   email: 'Rawan1172h@gmail.com',
   phone: '+968 79110606',
+  phoneAlt: '+968 79427580',
   linkedin: 'https://www.linkedin.com/in/rawan-al-siyabi',
   github: '',
 };
@@ -31,6 +32,7 @@ export const about = {
     { label: 'PHP / SQL', percent: 75 },
     { label: 'Swift', percent: 65 },
     { label: 'ESRI GIS Pro', percent: 60 },
+    { label: 'Digital Transformation', percent: 75 },
   ],
   tags: [
     { label: 'Muscat, OM', icon: 'MapPin' },
@@ -96,6 +98,17 @@ export const timeline = [
     ],
   },
   {
+    role: 'Game Development Bootcamp Participant',
+    company: 'Omantel',
+    location: 'Muscat, OM',
+    start: 'Aug 2023',
+    end: 'Aug 2023',
+    current: false,
+    bullets: [
+      'Delivered a playable game in one week using Unity and CSS at an intensive bootcamp, building and shipping a working product under guidance from industry experts.',
+    ],
+  },
+  {
     role: 'IT Support Technician',
     company: 'Middle East College',
     location: 'Muscat, OM',
@@ -113,7 +126,7 @@ export const stack = {
   frontend: ['javascript', 'html5', 'css3', 'swift', 'typescript'],
   backend:  ['php', 'mysql', 'postgresql'],
   gis:      ['arcgis', 'python', 'postgresql'],
-  tooling:  ['git', 'xcode', 'matlab', 'aws', 'unity'],
+  tooling:  ['git', 'xcode', 'matlab', 'aws', 'unity', 'sass', 'latex', 'shell', 'office'],
 };
 
 // Icon slugs map to react-icons/si names or lucide-react names
@@ -133,6 +146,10 @@ export const stackIcons: Record<string, { label: string; color: string; siSlug?:
   matlab:     { label: 'MATLAB',      color: '#e16737' },
   aws:        { label: 'AWS Cloud',   color: '#ff9900' },
   unity:      { label: 'Unity',       color: '#ffffff', siSlug: 'SiUnity' },
+  sass:       { label: 'SASS/LESS',   color: '#cc6699', siSlug: 'SiSass' },
+  latex:      { label: 'LaTeX',       color: '#008080', siSlug: 'SiLatex' },
+  shell:      { label: 'Shell Scripting', color: '#4eaa25', siSlug: 'SiGnubash' },
+  office:     { label: 'Microsoft Office', color: '#d83b01' },
 };
 
 export const projects = [
@@ -262,6 +279,20 @@ export const education = [
     end: '2023',
     status: 'degree' as const,
   },
+];
+
+export const strengths = [
+  'Analytical Thinking',
+  'Problem Solving',
+  'Attention to Detail',
+  'Cross-functional Collaboration',
+  'Regulatory Awareness',
+  'Security Mindset',
+];
+
+export const community = [
+  { label: 'Community', description: 'AI learning and professional development participation; regular attendee of programming and AI technology conferences.' },
+  { label: 'Membership', description: 'Member of ESGRS with interest in GIS and remote sensing fields.' },
 ];
 
 export const certificates = [

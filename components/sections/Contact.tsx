@@ -32,7 +32,7 @@ export default function Contact({ sectionRef }: { sectionRef?: React.RefObject<H
     {
       icon: <Phone size={20} />,
       label: t('contact_phone'),
-      value: profile.phone,
+      value: `${profile.phone} / ${profile.phoneAlt}`,
       href: `tel:${profile.phone}`,
       comment: '// by appointment',
     },

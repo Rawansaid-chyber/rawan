@@ -283,7 +283,7 @@ export default function Hero({ sectionRef }: { sectionRef?: React.RefObject<HTML
         <div className="avatar-wrap">
           <div className="avatar-ring">
             <Image
-              src="/avatar.jpg"
+              src={profile.avatarUrl}
               alt={profile.name}
               width={140}
               height={140}

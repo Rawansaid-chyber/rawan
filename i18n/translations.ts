@@ -32,6 +32,7 @@ export const translations = {
       'PHP / SQL':               'PHP / SQL',
       'Swift':                   'Swift',
       'ESRI GIS Pro':            'ESRI GIS Pro',
+      'Digital Transformation':  'Digital Transformation',
     },
     about_tags: {
       'Muscat, OM':        'Muscat, OM',
@@ -128,6 +129,7 @@ export const translations = {
       'PHP / SQL':               'PHP / SQL',
       'Swift':                   'Swift',
       'ESRI GIS Pro':            'ESRI GIS Pro',
+      'Digital Transformation':  'التحول الرقمي',
     },
     about_tags: {
       'Muscat, OM':        'مسقط، عُمان',
