@@ -12,7 +12,7 @@ export const profile = {
   email: 'Rawan1172h@gmail.com',
   phone: '+968 79110606',
   phoneAlt: '+968 79427580',
-  linkedin: 'https://www.linkedin.com/in/rawan-al-siyabi',
+  linkedin: 'https://www.linkedin.com/in/rawan-alsiyabi-732526295/',
   github: '',
 };
 

@@ -25,7 +25,7 @@ export default function Contact({ sectionRef }: { sectionRef?: React.RefObject<H
     {
       icon: <FaLinkedin size={20} />,
       label: t('contact_linkedin'),
-      value: 'rawan-al-siyabi',
+      value: 'rawan-alsiyabi-732526295',
       href: profile.linkedin,
       comment: '// open to connect',
     },
