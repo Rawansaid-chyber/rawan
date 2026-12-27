@@ -1,7 +1,7 @@
 'use client';
 import { motion } from 'framer-motion';
 import { Download, ExternalLink } from 'lucide-react';
-import { profile } from '@/content.config';
+import { profile, education, certificates } from '@/content.config';
 import { useLanguage } from '@/components/LanguageProvider';
 
 export default function Resume({ sectionRef }: { sectionRef?: React.RefObject<HTMLElement> }) {
@@ -46,7 +46,7 @@ export default function Resume({ sectionRef }: { sectionRef?: React.RefObject<HT
           <div><span style={{ color: 'var(--syn-keyword)' }}>Status:   </span><span style={{ color: '#3fb950' }}>{t('available')}</span></div>
         </div>
 
-        <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
+        <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 36 }}>
           <a href="/resume.pdf" download className="btn-primary" style={{ fontSize: 14, padding: '12px 24px' }}>
             <Download size={16} />
             {t('resume_download')}
@@ -55,6 +55,40 @@ export default function Resume({ sectionRef }: { sectionRef?: React.RefObject<HT
             <ExternalLink size={16} />
             {t('resume_open_tab')}
           </a>
+        </div>
+
+        {/* Education + Certifications */}
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+          gap: 24,
+          textAlign: 'left',
+        }}>
+          <div>
+            <p style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 11, color: 'var(--syn-comment)', marginBottom: 12 }}>
+              {'// education'}
+            </p>
+            {education.map(e => (
+              <div key={e.degree} style={{ marginBottom: 14 }}>
+                <p style={{ fontSize: 13, fontWeight: 600, color: 'var(--text-primary)' }}>{e.degree}</p>
+                <p style={{ fontSize: 12, color: 'var(--text-muted)' }}>{e.institution}</p>
+                <p style={{ fontSize: 11, color: 'var(--syn-comment)', fontFamily: 'JetBrains Mono, monospace' }}>
+                  {e.start} — {e.end}{e.status === 'expected' ? ' (expected)' : ''}
+                </p>
+              </div>
+            ))}
+          </div>
+          <div>
+            <p style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 11, color: 'var(--syn-comment)', marginBottom: 12 }}>
+              {'// certifications'}
+            </p>
+            {certificates.map(c => (
+              <div key={c.title} style={{ marginBottom: 10 }}>
+                <p style={{ fontSize: 12, color: 'var(--text-muted)' }}>{c.title}</p>
+                <p style={{ fontSize: 11, color: 'var(--syn-comment)', fontFamily: 'JetBrains Mono, monospace' }}>{c.date}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </motion.div>
     </section>

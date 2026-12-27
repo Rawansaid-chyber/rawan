@@ -5,14 +5,14 @@ import { LanguageProvider } from '@/components/LanguageProvider';
 import { profile } from '@/content.config';
 
 export const metadata: Metadata = {
-  title: `${profile.name} — Software Developer & GIS Programmer`,
+  title: `${profile.name} — ${profile.role}`,
   description:
-    'CS graduate from Middle East College (Coventry University). Full-stack developer and GIS programmer based in Muscat, Oman. NBO Hackathon 3rd place.',
-  keywords: ['Rawan Al Siyabi', 'Software Developer', 'GIS Programmer', 'ArcGIS', 'Swift', 'JavaScript', 'Oman', 'Muscat'],
+    'Software Developer, QA & Application Security Specialist from Middle East College (Coventry University), based in Muscat, Oman. Currently helping a licensed Omani fintech deliver secure, reliable money transfers abroad.',
+  keywords: ['Rawan Al Siyabi', 'Software Developer', 'QA Engineer', 'Application Security', 'Front-End Developer', 'Fintech', 'Swift', 'JavaScript', 'Oman', 'Muscat'],
   authors: [{ name: profile.name }],
   openGraph: {
-    title: `${profile.name} — Software Developer & GIS Programmer`,
-    description: 'Full-stack developer and GIS programmer based in Muscat, Oman.',
+    title: `${profile.name} — ${profile.role}`,
+    description: 'Software Developer, QA & Application Security Specialist based in Muscat, Oman.',
     url: 'https://rawanalsiyabi.dev',
     siteName: profile.name,
     locale: 'en_US',

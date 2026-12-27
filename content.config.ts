@@ -3,10 +3,10 @@
 export const profile = {
   name: 'Rawan Said Al Siyabi',
   handle: 'rawan',
-  role: 'Software Developer & GIS Programmer',
-  currentlyAt: 'Middle East College',
+  role: 'Software Developer, QA & Application Security Specialist',
+  currentlyAt: '360Remit',
   basedIn: 'Muscat, OM',
-  writes: ['JavaScript', 'Swift', 'SQL', 'PHP', 'Python'],
+  writes: ['JavaScript', 'Swift', 'SQL', 'PHP', 'Python', 'MATLAB'],
   availability: 'available' as const,
   avatarUrl: '/avatar.jpg',
   email: 'Rawan1172h@gmail.com',
@@ -16,27 +16,27 @@ export const profile = {
 };
 
 export const about = {
-  headline: 'Building software that maps the real world.',
-  subheadline: 'Fresh CS graduate blending full-stack development with GIS expertise.',
+  headline: 'Building digital services customers can trust.',
+  subheadline: 'Software Developer, QA & Application Security Specialist in fintech.',
   paragraphs: [
-    'I hold a BSc in Computer Science from Middle East College (in partnership with Coventry University, UK). My graduation project — a full-stack application for Mazoon Dairy Company — earned a 90% grade and gave me hands-on experience delivering production software against real business requirements.',
-    'Since graduating I have worked across government digital-transformation programs, satellite projects, and GIS infrastructure at three Omani ministries. I write across the stack — JavaScript, PHP and SQL on the web side; Swift for iOS; and Python when scripting spatial data in ArcGIS. I care about software that is reliable in the real world, not just in a demo.',
+    'I\u2019m a Software Developer, QA, and Application Security Specialist focused on building digital services people can trust. I hold a degree in Software Technology from Middle East College in collaboration with Coventry University, and I\u2019m currently continuing my studies in Information System Technology at Mazoon College.',
+    'Today I help a licensed Omani fintech deliver a secure, fully digital way to send money abroad \u2014 designing front-end screens, testing every release end to end, and validating payments, APIs, and security controls. My background also spans government digital transformation and GIS platforms, and I bring a quality-first, secure-by-design mindset to everything I build.',
   ],
   skills: [
-    { label: 'JavaScript / Web Dev', percent: 85 },
-    { label: 'ArcGIS Pro / GIS', percent: 85 },
-    { label: 'SQL / Databases', percent: 80 },
-    { label: 'Figma / UI-UX', percent: 75 },
-    { label: 'PHP / Backend', percent: 75 },
-    { label: 'Swift / iOS', percent: 70 },
-    { label: 'Mendix (Low-code)', percent: 70 },
-    { label: 'Python (Spatial)', percent: 65 },
+    { label: 'Front-End Development', percent: 85 },
+    { label: 'Testing & QA', percent: 85 },
+    { label: 'Security & API Testing', percent: 80 },
+    { label: 'JavaScript', percent: 80 },
+    { label: 'Python', percent: 75 },
+    { label: 'PHP / SQL', percent: 75 },
+    { label: 'Swift', percent: 65 },
+    { label: 'ESRI GIS Pro', percent: 60 },
   ],
   tags: [
     { label: 'Muscat, OM', icon: 'MapPin' },
-    { label: 'Full-Stack Dev', icon: 'Code2' },
-    { label: 'GIS Specialist', icon: 'Globe' },
-    { label: 'iOS Developer', icon: 'Smartphone' },
+    { label: 'QA & Security', icon: 'Code2' },
+    { label: 'Front-End Dev', icon: 'Smartphone' },
+    { label: 'Fintech', icon: 'Globe' },
     { label: 'Hackathon Winner', icon: 'Trophy' },
   ],
 };
@@ -46,43 +46,30 @@ export const timeline = [
     role: 'Testing, Quality Assurance & Application Security Specialist',
     company: '360Remit',
     location: 'Muscat, OM',
-    start: 'Dec 2025',
+    start: 'Oct 2025',
     end: 'Present',
     current: true,
     bullets: [
-      'Test planning, execution, and end-to-end QA across functional, integration, regression, UAT, API, and security testing cycles.',
-      'Validation of business, technical, and security requirements against functional specifications.',
-      'Defect and vulnerability tracking in close collaboration with developers through to resolution.',
-      'Cybersecurity validation for the mobile app and Admin Portal — authentication, session management, access control, and secure workflows.',
-      'Secure API and payment testing — wallet transactions, remittances, payment gateways, card payments, and fintech integrations.',
-      'Release validation, production verification, and audit-ready test documentation.',
+      'Design and develop front-end screens for the customer mobile app, so people can send money abroad in a few simple, clear steps.',
+      'Test every release end to end — from registration and identity checks through to the money reaching the receiver — validating wallet transactions, card payments, and payment gateway integrations.',
+      'Test the upcoming corporate platform (admin, staff, and client portals) built for business customers, and coordinate integration of an electronic KYB (company verification) service.',
+      'Implement and verify security controls — authentication, sessions, access control, and secure APIs — across the app and Admin Portal.',
+      'Keep the company audit-ready under its Oman licence with test reports, security evidence, release records, and regulatory progress reporting.',
+      'Support day-to-day operations of the live platform, following production issues through with development and operations teams until resolved.',
     ],
   },
   {
-    role: 'GIS Programmer (Training)',
-    company: 'Geo Solutions',
-    location: 'Muscat, OM',
-    start: '2024',
-    end: 'Jul 2025',
-    current: false,
-    bullets: [
-      'Spatial data management, analysis, and web-layer publishing using ArcGIS Pro.',
-      'Water infrastructure asset mapping — valves, hydrants, service connections — with ArcGIS Enterprise.',
-      'Resolved GIS layer projection issues and prepared datasets for web deployment.',
-      'Created thematic maps with categorised asset types for municipal infrastructure.',
-    ],
-  },
-  {
-    role: 'Digital Transformation Intern',
+    role: 'Digital Transformation Trainee',
     company: 'Ministry of Transport, Communications & IT',
     location: 'Muscat, OM',
     start: 'Nov 2023',
     end: 'Mar 2024',
     current: false,
     bullets: [
-      'Contributed to the national digital-transformation programme.',
-      'Evaluated technology solutions and delivered workshops to ministry stakeholders.',
-      'Produced written content and presented topics to ministry leadership.',
+      'Monitored how far government institutions have progressed in digital transformation, including launched e-services and apps.',
+      'Took part in field visits to government institutions, assessing progress against the ministry\u2019s evaluation indicators.',
+      'Contributed to the ministry\u2019s institutional assessments and worked on the government Open Data Portal.',
+      'Evaluated and presented workshop material on digital transformation, and studied national transformation policies to support adoption.',
     ],
   },
   {
@@ -93,22 +80,19 @@ export const timeline = [
     end: 'Jul 2024',
     current: false,
     bullets: [
-      'Used ESRI ArcGIS Pro for remote sensing and geospatial analysis.',
-      'Studied valley paths across Oman using satellite imagery.',
-      'Corrected Python scripts connecting spatial layers to the Geo Oman platform.',
+      'Ran remote sensing and spatial analysis in ESRI GIS Pro to help planners understand valley (wadi) paths across Oman.',
+      'Optimised Python code so results could feed into the national Geo Oman platform.',
     ],
   },
   {
     role: 'Space Program Intern',
-    company: 'Ministry of Transport, Communications & IT',
+    company: 'National Space Programme',
     location: 'Muscat, OM',
     start: 'Oct 2023',
     end: 'Nov 2023',
     current: false,
     bullets: [
-      'Participated in the National Space Program.',
-      'Contributed to project management and analysis workflows.',
-      'Worked on a CubeSat project focused on fish-wealth monitoring.',
+      'Supported Oman\u2019s CubeSat project — monitoring the country\u2019s fish wealth from space — through project management and analytical work.',
     ],
   },
   {
@@ -119,8 +103,8 @@ export const timeline = [
     end: '2022',
     current: false,
     bullets: [
-      'Provided technical support to students and academic staff.',
-      'Performed periodic hardware inspection and maintenance.',
+      'Kept staff and students working without interruption by providing campus-wide technical support.',
+      'Carried out regular inspection and maintenance of hardware.',
     ],
   },
 ];
@@ -129,7 +113,7 @@ export const stack = {
   frontend: ['javascript', 'html5', 'css3', 'swift', 'typescript'],
   backend:  ['php', 'mysql', 'postgresql'],
   gis:      ['arcgis', 'python', 'postgresql'],
-  tooling:  ['figma', 'git', 'xcode', 'mendix'],
+  tooling:  ['git', 'xcode', 'matlab', 'aws', 'unity'],
 };
 
 // Icon slugs map to react-icons/si names or lucide-react names
@@ -144,10 +128,11 @@ export const stackIcons: Record<string, { label: string; color: string; siSlug?:
   postgresql: { label: 'PostgreSQL',  color: '#4169e1', siSlug: 'SiPostgresql' },
   arcgis:     { label: 'ArcGIS Pro',  color: '#2c7bb6', siSlug: 'SiEsri' },
   python:     { label: 'Python',      color: '#3776ab', siSlug: 'SiPython' },
-  figma:      { label: 'Figma',       color: '#f24e1e', siSlug: 'SiFigma' },
   git:        { label: 'Git',         color: '#f05032', siSlug: 'SiGit' },
   xcode:      { label: 'Xcode',       color: '#147efb', siSlug: 'SiXcode' },
-  mendix:     { label: 'Mendix',      color: '#0595db', siSlug: 'SiMendix' },
+  matlab:     { label: 'MATLAB',      color: '#e16737' },
+  aws:        { label: 'AWS Cloud',   color: '#ff9900' },
+  unity:      { label: 'Unity',       color: '#ffffff', siSlug: 'SiUnity' },
 };
 
 export const projects = [
@@ -262,9 +247,28 @@ export const interests = [
   },
 ];
 
+export const education = [
+  {
+    degree: 'Information System Technology',
+    institution: 'Mazoon College',
+    start: '2025',
+    end: '2027',
+    status: 'expected' as const,
+  },
+  {
+    degree: 'Software Technology',
+    institution: 'Middle East College in collaboration with Coventry University',
+    start: '2020',
+    end: '2023',
+    status: 'degree' as const,
+  },
+];
+
 export const certificates = [
-  'Certified Lean Six Sigma White Belt / Yellow Belt',
-  'Complete Agile Scrum Master Certification Training',
+  { date: 'Dec 2023', title: 'Cloud foundations and practical platform understanding (certified training)' },
+  { date: 'Nov 2023', title: 'Healthcare-focused emerging technologies (online webinar)' },
+  { date: 'Sep 2023', title: 'HTML5, CSS3, and JavaScript (Udemy)' },
+  { date: 'Apr 2023', title: 'Professional JavaScript development (Udemy)' },
 ];
 
 export const travel = {

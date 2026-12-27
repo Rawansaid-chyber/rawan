@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import Image from 'next/image';
 import { Mail, MapPin, ChevronRight, Download } from 'lucide-react';
 import { FaLinkedin } from 'react-icons/fa';
-import { profile } from '@/content.config';
+import { profile, projects } from '@/content.config';
 import { useLanguage } from '@/components/LanguageProvider';
 import { useEffect, useRef, useState } from 'react';
 
@@ -95,8 +95,8 @@ function FloatingKeywords() {
 
 /* ── Typewriter role ───────────────────────────────────────── */
 const ROLES: Record<'en' | 'ar', string[]> = {
-  en: ['Software Developer', 'GIS Programmer', 'iOS Developer', 'Full-Stack Engineer'],
-  ar: ['مطوّرة برمجيات', 'مبرمجة GIS', 'مطوّرة iOS', 'مهندسة فُل ستاك'],
+  en: ['Software Developer', 'QA Engineer', 'Application Security Specialist', 'Front-End Developer'],
+  ar: ['مطوّرة برمجيات', 'مهندسة ضمان جودة', 'مختصة أمان تطبيقات', 'مطوّرة واجهات أمامية'],
 };
 
 function TypewriterRole({ lang }: { lang: 'en' | 'ar' }) {
@@ -136,11 +136,11 @@ function TypewriterRole({ lang }: { lang: 'en' | 'ar' }) {
 
 /* ── Language activity bars ────────────────────────────────── */
 const LANGS = [
-  { label: 'TypeScript', pct: 85, color: '#05D9E8' },
+  { label: 'JavaScript', pct: 80, color: '#05D9E8' },
   { label: 'Python',     pct: 75, color: '#FFC000' },
+  { label: 'PHP',        pct: 70, color: '#B026FF' },
+  { label: 'SQL',        pct: 75, color: '#01FFC3' },
   { label: 'Swift',      pct: 65, color: '#FF2A6D' },
-  { label: 'SQL / GIS',  pct: 80, color: '#01FFC3' },
-  { label: 'JavaScript', pct: 78, color: '#B026FF' },
 ];
 
 /* ── Main component ────────────────────────────────────────── */
@@ -223,9 +223,9 @@ export default function Hero({ sectionRef }: { sectionRef?: React.RefObject<HTML
         >
           {[
             { num: '200+', label: 'Commits' },
-            { num: '6',    label: 'Projects' },
-            { num: '5',    label: 'Languages' },
-            { num: '2',    label: 'Internships' },
+            { num: String(projects.length),      label: 'Projects' },
+            { num: String(profile.writes.length), label: 'Languages' },
+            { num: '3',    label: 'Internships' },
           ].map(({ num, label }) => (
             <div key={label} className="hero-stat">
               <span className="hero-stat-num">{num}</span>
